@@ -35,7 +35,7 @@ You can run the compiled server directly:
 node build/index.js
 ```
 
-Or use npx to run the package (after publishing to npm):
+Or use npx to run the package:
 ```bash
 npx -y gitignore-recommender
 ```
