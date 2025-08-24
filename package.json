@@ -1,0 +1,47 @@
+{
+  "name": "gitignore-recommender",
+  "version": "0.1.0",
+  "description": "MCP server that recommends and generates .gitignore files from github/gitignore",
+  "private": false,
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "gitignore-recommender": "./build/index.js"
+  },
+  "files": [
+    "build"
+  ],
+  "scripts": {
+    "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
+    "prepare": "npm run build",
+    "prepack": "npm run build",
+    "watch": "tsc --watch",
+    "inspector": "npx @modelcontextprotocol/inspector build/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rigerc/gitignore-recommender.git"
+  },
+  "author": "Your Name <you@example.com>",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "gitignore",
+    "gitignore-recommender",
+    "modelcontextprotocol"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "0.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
